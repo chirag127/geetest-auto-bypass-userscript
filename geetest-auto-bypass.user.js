@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         GeeTest Slider Auto-Bypass
-// @namespace    https://github.com/chirag127/userscripts
+// @namespace    https://github.com/chirag127/geetest-auto-bypass-userscript
 // @version      1.0.0
 // @description  Opens GeeTest v3/v4 sliders and drags the handle across the track with humanised pointer steps, retrying on failure. ScriptCat switch, on by default, no solver API.
 // @author       chirag127
@@ -13,10 +13,10 @@
 // @grant        GM_log
 // @grant        CAT_registerMenuInput
 // @license      MIT
-// @homepageURL  https://github.com/chirag127/userscripts/tree/main/scripts/geetest-auto-bypass
-// @supportURL   https://github.com/chirag127/userscripts/issues
-// @updateURL    https://raw.githubusercontent.com/chirag127/userscripts/main/scripts/geetest-auto-bypass/geetest-auto-bypass.user.js
-// @downloadURL  https://raw.githubusercontent.com/chirag127/userscripts/main/scripts/geetest-auto-bypass/geetest-auto-bypass.user.js
+// @homepageURL  https://github.com/chirag127/geetest-auto-bypass-userscript
+// @supportURL   https://github.com/chirag127/geetest-auto-bypass-userscript/issues
+// @updateURL    https://raw.githubusercontent.com/chirag127/geetest-auto-bypass-userscript/main/geetest-auto-bypass.user.js
+// @downloadURL  https://raw.githubusercontent.com/chirag127/geetest-auto-bypass-userscript/main/geetest-auto-bypass.user.js
 // ==/UserScript==
 
 (() => {

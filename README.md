@@ -6,7 +6,7 @@ Opens GeeTest sliders and drags the handle across the track with eased pointer s
 
 ## Install
 
-[Click here to install in ScriptCat](https://raw.githubusercontent.com/chirag127/userscripts/main/scripts/geetest-auto-bypass/geetest-auto-bypass.user.js)
+[Click here to install in ScriptCat](https://raw.githubusercontent.com/chirag127/geetest-auto-bypass-userscript/main/geetest-auto-bypass.user.js)
 
 ## How it works
 
