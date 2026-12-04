@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         GeeTest Slider Auto-Bypass
-// @namespace    https://github.com/chirag127/geetest-auto-bypass-userscript
+// @namespace    https://github.com/chirag127/userscripts
 // @version      1.0.0
 // @description  Opens GeeTest v3/v4 sliders and drags the handle across the track with humanised pointer steps, retrying on failure. ScriptCat switch, on by default, no solver API.
 // @author       chirag127
