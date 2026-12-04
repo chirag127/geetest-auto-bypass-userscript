@@ -1,3 +1,5 @@
+> Maintained in [chirag127/geetest-auto-bypass-userscript](https://github.com/chirag127/geetest-auto-bypass-userscript). [Install](https://raw.githubusercontent.com/chirag127/geetest-auto-bypass-userscript/main/geetest-auto-bypass.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # geetest-auto-bypass
 
 [⭐ Star this repo ⭐](https://github.com/chirag127/userscripts)
